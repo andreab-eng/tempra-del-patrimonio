@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>Tempra del Patrimonio — Consulenza patrimoniale per imprenditori</title>
+<title>Consulenza finanziaria per aziende metalmeccaniche — provincia di Brescia</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -21,81 +21,95 @@
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{-webkit-text-size-adjust:100%;}
-  body{
-    font-family:'Inter', sans-serif;
-    background:var(--cream);
-    color:var(--ink);
-    line-height:1.65;
-    -webkit-font-smoothing:antialiased;
-  }
+  body{font-family:'Inter', sans-serif; background:var(--cream); color:var(--ink); line-height:1.65; -webkit-font-smoothing:antialiased;}
   .wrap{max-width:520px; margin:0 auto; padding:0 24px;}
-  h1,h2,h3{font-family:'Playfair Display', serif; font-weight:600; line-height:1.18; color:inherit;}
-  .eyebrow{
-    font-size:11px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase;
-    color:var(--gold-dark);
-  }
+  h1,h2,h3{font-family:'Playfair Display', serif; font-weight:600; line-height:1.2; color:inherit;}
+  .eyebrow{font-size:11px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-dark);}
   a{color:inherit;}
+  .placeholder{color:var(--stone); font-style:italic;}
 
-  /* EMBLEMA / LOGO DEDICATO */
-  .emblem{display:block;}
-  .lockup{display:flex; align-items:center; gap:16px; margin-bottom:44px;}
-  .lockup-text{font-family:'Playfair Display', serif; font-size:14px; letter-spacing:0.06em; font-weight:600;}
-  .lockup-text .sub{display:block; font-family:'Inter'; font-size:10.5px; font-weight:400; letter-spacing:0.03em; color:var(--stone); margin-top:3px;}
+  .lockup{display:flex; align-items:center; gap:16px; margin-bottom:40px;}
+  .lockup-text{font-family:'Playfair Display', serif; font-size:14px; letter-spacing:0.05em; font-weight:600;}
+  .lockup-text .sub{display:block; font-family:'Inter'; font-size:10.5px; font-weight:400; letter-spacing:0.03em; color:rgba(247,245,239,0.55); margin-top:3px;}
   .divider-v{width:1px; height:34px; background:var(--hairline-onnavy);}
 
   /* HERO */
-  .hero{background:var(--navy); color:var(--cream); padding:40px 0 46px;}
-  .hero .lockup-text .sub{color:rgba(247,245,239,0.55);}
-  .hero h1{font-size:34px; margin:18px 0 18px; letter-spacing:-0.01em;}
-  .hero h1 em{font-style:italic; color:var(--gold);}
-  .hero p.lead{font-family:'Playfair Display', serif; font-style:italic; font-size:17px; font-weight:400; color:rgba(247,245,239,0.75); max-width:42ch; margin-bottom:8px;}
+  .hero{background:var(--navy); color:var(--cream); padding:40px 0 44px;}
+  .hero h1{font-size:32px; margin:16px 0 16px; letter-spacing:-0.01em;}
+  .hero p.lead{font-size:15.5px; color:rgba(247,245,239,0.75); max-width:42ch; margin-bottom:28px;}
+  .cta-btn{
+    display:inline-flex; align-items:center; gap:10px; background:var(--gold); color:var(--navy);
+    font-weight:600; font-size:14.5px; padding:14px 22px; border-radius:2px; text-decoration:none; width:100%; justify-content:center;
+  }
+  .cta-sub{display:block; text-align:center; font-size:12.5px; color:rgba(247,245,239,0.55); margin-top:12px;}
 
-  .rule{border:none; border-top:1px solid var(--hairline-onnavy); margin:32px 0 0;}
-  .rule.light{border-top:1px solid var(--hairline);}
-
-  /* SECTION GENERIC */
-  section{padding:52px 0;}
+  section{padding:48px 0;}
   section.light{background:var(--cream);}
-  h2.section-title{font-size:24px; margin:12px 0 20px; letter-spacing:-0.01em;}
+  section.white{background:#fff;}
+  h2.section-title{font-size:23px; margin:12px 0 18px; letter-spacing:-0.01em;}
   p.body-text{font-size:15px; color:#3A3A36; margin-bottom:14px;}
 
-  /* PROBLEMA */
-  .question-list{list-style:none; margin-top:8px;}
-  .question-list li{
-    padding:18px 0; border-bottom:1px solid var(--hairline); font-size:15px; color:var(--ink);
+  /* PROBLEMI */
+  .question-list{list-style:none; margin-top:6px;}
+  .question-list li{padding:16px 0; border-bottom:1px solid var(--hairline); font-size:15px;}
+  .question-list li b{display:block; font-weight:600; margin-bottom:3px;}
+  .question-list li span{font-size:13.5px; color:var(--stone);}
+
+  /* CARDS SERVIZI */
+  .card-grid{display:grid; grid-template-columns:1fr; gap:14px; margin-top:20px;}
+  .service-card{border:1px solid var(--hairline); border-radius:4px; padding:20px; background:#fff;}
+  .service-card .num{font-family:'Playfair Display', serif; font-style:italic; color:var(--gold-dark); font-size:13px;}
+  .service-card h3{font-size:16.5px; margin:6px 0 6px;}
+  .service-card p{font-size:13.5px; color:var(--stone);}
+
+  /* PERCHE SCEGLIERCI */
+  .why-list{margin-top:8px;}
+  .why-item{display:flex; gap:14px; padding:16px 0; border-top:1px solid var(--hairline);}
+  .why-item:last-child{border-bottom:1px solid var(--hairline);}
+  .why-mark{width:6px; height:6px; border-radius:50%; background:var(--gold); flex-shrink:0; margin-top:8px;}
+  .why-item h3{font-size:15.5px; margin-bottom:3px;}
+  .why-item p{font-size:13.5px; color:var(--stone);}
+
+  /* CASO STUDIO */
+  .case-box{background:var(--navy); color:var(--cream); border-radius:6px; padding:26px 22px; margin-top:18px;}
+  .case-row{padding:14px 0; border-top:1px solid var(--hairline-onnavy);}
+  .case-row:first-child{border-top:none; padding-top:0;}
+  .case-row .case-label{font-family:'Playfair Display', serif; font-style:italic; color:var(--gold); font-size:13px; display:block; margin-bottom:5px;}
+  .case-row p{font-size:14px; color:rgba(247,245,239,0.85);}
+
+  /* CHI SIAMO */
+  .profile-row{display:flex; gap:16px; align-items:flex-start; margin-top:16px;}
+  .photo-slot{
+    width:84px; height:84px; border-radius:50%; border:1px dashed var(--stone); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:9px; color:var(--stone); text-align:center; line-height:1.3;
   }
-  .question-list li .q-num{font-family:'Playfair Display', serif; font-style:italic; color:var(--gold-dark); margin-right:10px; font-size:14px;}
+  .profile-text h3{font-size:17px; margin-bottom:4px;}
+  .profile-text p.role{font-size:12.5px; color:var(--gold-dark); margin-bottom:8px; font-weight:600; letter-spacing:0.02em;}
 
-  /* PROCESSO */
-  .step{padding:24px 0; border-top:1px solid var(--hairline);}
-  .step:last-child{border-bottom:1px solid var(--hairline);}
-  .step .step-label{font-family:'Playfair Display', serif; font-style:italic; font-size:13px; color:var(--gold-dark); display:block; margin-bottom:6px;}
-  .step h3{font-size:18px; font-weight:600; margin-bottom:6px;}
-  .step p{font-size:14.5px; color:#3A3A36;}
+  /* FAQ */
+  .faq-item{padding:18px 0; border-top:1px solid var(--hairline);}
+  .faq-item:last-child{border-bottom:1px solid var(--hairline);}
+  .faq-item h3{font-family:'Inter'; font-weight:600; font-size:15px; margin-bottom:6px;}
+  .faq-item p{font-size:14px; color:#3A3A36;}
 
-  /* PERCHE FIDEURAM */
-  .stat-row{margin-top:24px;}
-  .stat{
-    padding:18px 0; border-top:1px solid var(--hairline);
-  }
-  .stat:last-child{border-bottom:1px solid var(--hairline);}
-  .stat .num{font-family:'Playfair Display', serif; font-size:19px; color:var(--navy); display:block; margin-bottom:3px;}
-  .stat .label{font-size:13px; color:var(--stone); line-height:1.4;}
+  /* CTA FINALE */
+  .final-cta{background:var(--navy); color:var(--cream); border-radius:6px; padding:32px 24px; text-align:center;}
+  .final-cta h2{color:var(--cream); font-size:22px; margin-bottom:18px;}
+  .phone-big{font-size:19px; letter-spacing:0.02em; color:var(--gold); margin-bottom:16px; font-weight:600;}
 
-  /* LOGO FIDEURAM dedicato */
-  .logo-section{background:#fff; padding:36px 0; text-align:center; border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);}
-  .logo-big-slot{
-    max-width:280px; height:64px; margin:16px auto 0; border:1px dashed var(--stone); border-radius:2px;
-    display:flex; align-items:center; justify-content:center; font-size:11.5px; color:var(--stone); line-height:1.5; padding:8px;
-  }
-
-  footer{padding:34px 0 40px; background:var(--navy); color:rgba(247,245,239,0.5);}
-  footer p{font-size:10.5px; line-height:1.7;}
-  footer .foot-lockup{margin-bottom:18px; color:rgba(247,245,239,0.85); font-family:'Playfair Display'; font-size:13px; letter-spacing:0.05em;}
+  /* FOOTER */
+  footer{padding:36px 0 30px; background:#fff; border-top:1px solid var(--hairline);}
+  .foot-lockup{font-family:'Playfair Display'; font-size:14px; margin-bottom:16px;}
+  .foot-grid{font-size:13px; color:#3A3A36;}
+  .foot-grid div{padding:8px 0; border-top:1px solid var(--hairline);}
+  .foot-grid div:first-child{border-top:none;}
+  .foot-grid .k{color:var(--stone); font-size:11px; text-transform:uppercase; letter-spacing:0.08em; display:block; margin-bottom:2px;}
+  footer .disclaimer{font-size:10.5px; color:var(--stone); line-height:1.7; margin-top:24px;}
 
   @media (min-width:600px){
-    .hero h1{font-size:44px;}
+    .hero h1{font-size:40px;}
     .wrap{padding:0 32px;}
+    .card-grid{grid-template-columns:1fr 1fr;}
   }
 </style>
 </head>
@@ -105,90 +119,150 @@
 <section class="hero">
   <div class="wrap">
     <div class="lockup">
-      <svg class="emblem" width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Emblema Tempra del Patrimonio">
+      <svg width="40" height="40" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <circle cx="22" cy="22" r="21" fill="none" stroke="#B08D57" stroke-width="1"/>
         <circle cx="22" cy="22" r="17.5" fill="none" stroke="#B08D57" stroke-width="0.5" opacity="0.5"/>
         <path d="M22 11 C 17.5 17, 15.5 21, 17 25.5 C 18.3 29.3, 25.7 29.3, 27 25.5 C 28.5 21, 26.5 17, 22 11 Z" fill="none" stroke="#B08D57" stroke-width="1.1"/>
         <path d="M14 30 L 30 30" stroke="#B08D57" stroke-width="0.8"/>
-        <path d="M13 33.5 C 18 31.5, 26 31.5, 31 33.5" fill="none" stroke="#B08D57" stroke-width="0.7" opacity="0.7"/>
       </svg>
-      <div class="lockup-text">TEMPRA&nbsp;DEL&nbsp;PATRIMONIO<span class="sub">Consulenza patrimoniale per imprenditori</span></div>
-      <div class="divider-v"></div>
-      <!-- SOSTITUIRE con <img src="logo-fideuram.png"> il logo ufficiale FIDEURAM -->
-      <div style="font-size:9px; letter-spacing:0.08em; color:rgba(247,245,239,0.45); text-transform:uppercase; line-height:1.5;">FIDEURAM<br>Private Banking</div>
+      <div class="lockup-text">TEMPRA&nbsp;DEL&nbsp;PATRIMONIO<span class="sub">FIDEURAM Private Banking</span></div>
     </div>
 
-    <span class="eyebrow">Dopo la vendita, la gestione del capitale</span>
-    <h1>Il ricavato della tua azienda merita la stessa cura riposta nel <em>costruirla</em></h1>
-    <p class="lead">Un percorso di consulenza dedicato a chi ha ceduto, fuso o riorganizzato un'attività nel settore metalmeccanico.</p>
+    <h1>Consulenza finanziaria per aziende metalmeccaniche della provincia di Brescia</h1>
+    <p class="lead">Aiutiamo le PMI del settore a pianificare investimenti, gestire la liquidità e proteggere il patrimonio aziendale.</p>
+
+    <a class="cta-btn" href="tel:+393355493857">Chiama per una consulenza gratuita</a>
+    <span class="cta-sub">335 5493857 — nessuna prenotazione online, solo una telefonata diretta</span>
   </div>
 </section>
 
 <!-- IL PROBLEMA -->
 <section class="light">
   <div class="wrap">
-    <span class="eyebrow">La situazione</span>
-    <h2 class="section-title">Le domande che si pongono davvero gli imprenditori dopo un liquidity event</h2>
-    <p class="body-text">Che si tratti della cessione dell'azienda, di un ramo d'azienda, di una fusione o dell'ingresso di un fondo, il momento della vendita è solo il primo passaggio. Quello che accade dopo è altrettanto decisivo.</p>
+    <span class="eyebrow">Le sfide del settore</span>
+    <h2 class="section-title">Conosciamo le sfide della tua azienda.</h2>
+    <p class="body-text">Chi guida un'azienda metalmeccanica si confronta ogni giorno con decisioni che hanno un impatto diretto sui conti e sul futuro dell'impresa. Ecco i temi che incontriamo più spesso:</p>
     <ul class="question-list">
-      <li><span class="q-num">I.</span>Dove colloco una liquidità così importante, senza lasciarla ferma né esporla a un unico rischio?</li>
-      <li><span class="q-num">II.</span>Come proteggo il potere d'acquisto di questo capitale nei prossimi 10-20 anni?</li>
-      <li><span class="q-num">III.</span>Come organizzo il passaggio ai familiari, in modo ordinato e senza sorprese fiscali?</li>
-      <li><span class="q-num">IV.</span>Ha senso reinvestire nel settore, o è il momento di diversificare?</li>
-      <li><span class="q-num">V.</span>Chi mi segue con continuità, oltre la firma del contratto di cessione?</li>
+      <li><b>Investimenti in macchinari</b><span>Quando conviene acquistare, quando è meglio finanziare o valutare il leasing.</span></li>
+      <li><b>Gestione della liquidità</b><span>Come tenere la cassa disponibile senza lasciarla infruttifera.</span></li>
+      <li><b>Tempi di incasso</b><span>Come pianificare la finanza aziendale quando i pagamenti dei clienti arrivano in ritardo.</span></li>
+      <li><b>Costo delle materie prime</b><span>Come proteggersi dalla volatilità dei prezzi di acciaio e semilavorati.</span></li>
+      <li><b>Crescita dell'azienda</b><span>Come finanziare l'espansione senza indebolire la solidità patrimoniale.</span></li>
+      <li><b>Passaggio generazionale</b><span>Come organizzare per tempo il passaggio dell'azienda e del patrimonio ai familiari.</span></li>
     </ul>
   </div>
 </section>
 
-<!-- IL SERVIZIO / PROCESSO -->
-<section class="light" style="background:#fff;">
+<!-- COME POSSIAMO AIUTARTI -->
+<section class="white">
   <div class="wrap">
-    <span class="eyebrow">Come lavoriamo insieme</span>
-    <h2 class="section-title">Un percorso in tre fasi</h2>
-
-    <div class="step">
-      <span class="step-label">Prima fase</span>
-      <h3>Fotografia della situazione</h3>
-      <p>Analizziamo insieme l'importo, i tempi dell'operazione e gli impegni familiari e aziendali già assunti.</p>
-    </div>
-    <div class="step">
-      <span class="step-label">Seconda fase</span>
-      <h3>Struttura su misura</h3>
-      <p>Costruiamo una gestione della liquidità coerente con i tuoi orizzonti temporali: una parte prudente e disponibile, una pensata per crescere nel tempo.</p>
-    </div>
-    <div class="step">
-      <span class="step-label">Terza fase</span>
-      <h3>Continuità nel tempo</h3>
-      <p>Il patrimonio si segue, non si abbandona dopo la firma: revisioni periodiche, aggiornamenti fiscali e successori.</p>
+    <span class="eyebrow">I nostri servizi</span>
+    <h2 class="section-title">Come possiamo aiutarti</h2>
+    <div class="card-grid">
+      <div class="service-card">
+        <span class="num">01</span>
+        <h3>Pianificazione finanziaria</h3>
+        <p>Una visione d'insieme su azienda e patrimonio personale, con obiettivi chiari e verificabili nel tempo.</p>
+      </div>
+      <div class="service-card">
+        <span class="num">02</span>
+        <h3>Gestione della liquidità</h3>
+        <p>Strutturiamo la cassa aziendale in modo che resti disponibile ma non ferma e infruttifera.</p>
+      </div>
+      <div class="service-card">
+        <span class="num">03</span>
+        <h3>Investimenti aziendali</h3>
+        <p>Supporto nella valutazione finanziaria di nuovi macchinari, impianti o espansioni produttive.</p>
+      </div>
+      <div class="service-card">
+        <span class="num">04</span>
+        <h3>Tutela del patrimonio</h3>
+        <p>Protezione del patrimonio personale e aziendale da imprevisti, rischi di settore e passaggio generazionale.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- PERCHE FIDEURAM -->
+<!-- PERCHE SCEGLIERE NOI -->
 <section class="light">
   <div class="wrap">
-    <span class="eyebrow">Perché FIDEURAM Private Banking</span>
-    <h2 class="section-title">La solidità di un grande gruppo, la vicinanza di un consulente di territorio</h2>
-    <p class="body-text">Faccio parte di FIDEURAM — Intesa Sanpaolo Private Banking, la realtà italiana di riferimento per la gestione dei grandi patrimoni privati. Seguo personalmente ogni fase del percorso, come unico referente.</p>
-    <div class="stat-row">
-      <div class="stat"><span class="num">Primo gruppo in Italia</span><span class="label">per masse gestite nel private banking</span></div>
-      <div class="stat"><span class="num">Un unico referente</span><span class="label">lo stesso consulente per tutta la relazione</span></div>
-      <div class="stat"><span class="num">Radicamento territoriale</span><span class="label">conoscenza diretta del tessuto industriale bresciano</span></div>
+    <span class="eyebrow">Perché sceglierci</span>
+    <h2 class="section-title">Perché scegliere noi</h2>
+    <div class="why-list">
+      <div class="why-item"><div class="why-mark"></div><div><h3>Conosciamo il settore</h3><p>Esperienza diretta con imprese metalmeccaniche e acciaierie del territorio bresciano.</p></div></div>
+      <div class="why-item"><div class="why-mark"></div><div><h3>Soluzioni personalizzate</h3><p>Nessun prodotto standard: ogni percorso è costruito sulla situazione reale dell'azienda.</p></div></div>
+      <div class="why-item"><div class="why-mark"></div><div><h3>Collaborazione con commercialisti e altri professionisti</h3><p>Lavoriamo insieme al tuo commercialista e ai tuoi consulenti di fiducia, senza sovrapposizioni.</p></div></div>
+      <div class="why-item"><div class="why-mark"></div><div><h3>Approccio orientato agli obiettivi</h3><p>Partiamo sempre da cosa vuoi ottenere tu, non da cosa dobbiamo vendere noi.</p></div></div>
+      <div class="why-item"><div class="why-mark"></div><div><h3>Relazione continuativa</h3><p>Il rapporto prosegue nel tempo, con revisioni periodiche e disponibilità diretta.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- LOGO FIDEURAM DEDICATO -->
-<div class="logo-section wrap">
-  <span class="eyebrow">Gruppo di appartenenza</span>
-  <div class="logo-big-slot">
-    Inserire qui il logo ufficiale FIDEURAM — Intesa Sanpaolo Private Banking
+<!-- CASO STUDIO -->
+<section class="white">
+  <div class="wrap">
+    <span class="eyebrow">Un esempio concreto</span>
+    <h2 class="section-title">Caso studio</h2>
+    <div class="case-box">
+      <div class="case-row"><span class="case-label">Situazione</span><p class="placeholder">[Da personalizzare: descrizione anonima dell'azienda e del contesto di partenza, es. dimensione, settore specifico, criticità riscontrata.]</p></div>
+      <div class="case-row"><span class="case-label">Intervento</span><p class="placeholder">[Da personalizzare: descrizione sintetica delle azioni messe in campo.]</p></div>
+      <div class="case-row"><span class="case-label">Risultato</span><p class="placeholder">[Da personalizzare: beneficio ottenuto, espresso in modo verificabile e coerente con la normativa sulla comunicazione finanziaria.]</p></div>
+    </div>
   </div>
-</div>
+</section>
 
+<!-- CHI SIAMO -->
+<section class="light">
+  <div class="wrap">
+    <span class="eyebrow">Chi siamo</span>
+    <h2 class="section-title">Chi siamo</h2>
+    <div class="profile-row">
+      <div class="photo-slot">FOTO<br>CONSULENTE</div>
+      <div class="profile-text">
+        <h3>Gabriele</h3>
+        <p class="role">Consulente Finanziario FIDEURAM — Intesa Sanpaolo Private Banking</p>
+        <p class="placeholder">[Da personalizzare: anni di esperienza nel settore, percorso professionale.]</p>
+      </div>
+    </div>
+    <p class="body-text" style="margin-top:18px;"><b>Metodo di lavoro:</b> <span class="placeholder">[Da personalizzare: come si svolgono gli incontri, la frequenza dei follow-up, gli strumenti utilizzati.]</span></p>
+    <p class="body-text"><b>Filosofia:</b> <span class="placeholder">[Da personalizzare: i principi che guidano l'approccio alla consulenza.]</span></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="white">
+  <div class="wrap">
+    <span class="eyebrow">Domande frequenti</span>
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq-item"><h3>A chi è rivolta la consulenza?</h3><p>A titolari e soci di aziende metalmeccaniche della provincia di Brescia che vogliono organizzare meglio la gestione finanziaria dell'impresa e del proprio patrimonio personale.</p></div>
+    <div class="faq-item"><h3>Collaborate con il mio commercialista?</h3><p>Sì. Il confronto con commercialista, notaio e altri professionisti di fiducia dell'azienda fa parte del metodo di lavoro, per garantire coerenza su ogni aspetto.</p></div>
+    <div class="faq-item"><h3>Come funziona il primo incontro?</h3><p>È un colloquio conoscitivo, senza impegno, per capire la situazione dell'azienda e valutare insieme se e come possiamo essere utili.</p></div>
+    <div class="faq-item"><h3>Quanto costa?</h3><p>Il primo colloquio è gratuito. Eventuali costi dei servizi successivi vengono sempre illustrati ed espressamente concordati in anticipo, in piena trasparenza.</p></div>
+  </div>
+</section>
+
+<!-- CTA FINALE -->
+<section class="light">
+  <div class="wrap">
+    <div class="final-cta">
+      <h2>Scopri come migliorare la gestione finanziaria della tua azienda.</h2>
+      <div class="phone-big">335 5493857</div>
+      <a class="cta-btn" href="tel:+393355493857">Chiama per una consulenza gratuita</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
 <footer class="wrap">
   <div class="foot-lockup">Tempra del Patrimonio</div>
-  <p>Progetto informativo a cura di Gabriele, Consulente Finanziario FIDEURAM — Intesa Sanpaolo Private Banking. Messaggio con finalità puramente informativa e promozionale: non costituisce consulenza in materia di investimenti, offerta al pubblico né sollecitazione all'investimento. Per informazioni su servizi, costi e rischi si rimanda ai documenti informativi previsti dalla normativa applicabile. Testo da sottoporre all'ufficio compliance FIDEURAM prima della pubblicazione.</p>
+  <div class="foot-grid">
+    <div><span class="k">Telefono</span>335 5493857</div>
+    <div><span class="k">Email</span><span class="placeholder">[inserisci email]</span></div>
+    <div><span class="k">LinkedIn</span><span class="placeholder">[inserisci link profilo]</span></div>
+    <div><span class="k">Informativa privacy</span><span class="placeholder">[inserisci link informativa privacy]</span></div>
+    <div><span class="k">Dati professionali</span><span class="placeholder">[inserisci n. iscrizione Albo Unico dei Consulenti Finanziari — OCF]</span></div>
+  </div>
+  <p class="disclaimer">Tempra del Patrimonio è un progetto informativo a cura di Gabriele, Consulente Finanziario FIDEURAM — Intesa Sanpaolo Private Banking. Messaggio con finalità puramente informativa e promozionale: non costituisce consulenza in materia di investimenti, offerta al pubblico né sollecitazione all'investimento. Per informazioni su servizi, costi e rischi si rimanda ai documenti informativi previsti dalla normativa applicabile. Testo da sottoporre all'ufficio compliance FIDEURAM prima della pubblicazione.</p>
 </footer>
 
 </body>
